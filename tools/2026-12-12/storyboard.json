@@ -1,0 +1,436 @@
+{
+ "title": "Chelsea @ Man City 2026-12-12",
+ "aspect": "16:9",
+ "vo": "audio/vo_pad.mp3",
+ "music": {
+  "src": "audio/music/bed.wav",
+  "gain_db": -16,
+  "duck_db": -9
+ },
+ "cuts_ok": [],
+ "beats": [
+  {
+   "card": "cards/intro.html",
+   "render": "renders/intro.mp4",
+   "at": 0.0,
+   "duration": 4.0,
+   "why": "intro",
+   "sound": {
+    "music": "bed",
+    "sfx": [
+     {
+      "role": "whoosh",
+      "at": 0.3,
+      "volume_db": -8
+     },
+     {
+      "role": "whoosh",
+      "at": 3.5,
+      "volume_db": -6
+     }
+    ]
+   }
+  },
+  {
+   "card": "cards/s1.html",
+   "render": "renders/s1.mp4",
+   "at": 4.0,
+   "duration": 11.3,
+   "why": "s1",
+   "sound": {
+    "music": "bed",
+    "sfx": [
+     {
+      "role": "whoosh",
+      "at": 4.27,
+      "volume_db": -9
+     },
+     {
+      "role": "click",
+      "at": 5.8,
+      "volume_db": -5
+     },
+     {
+      "role": "deal",
+      "at": 6.4,
+      "volume_db": -9
+     },
+     {
+      "role": "deal",
+      "at": 7.9,
+      "volume_db": -9
+     },
+     {
+      "role": "click",
+      "at": 10.0,
+      "volume_db": -4
+     },
+     {
+      "role": "click",
+      "at": 11.95,
+      "volume_db": -4
+     }
+    ]
+   }
+  },
+  {
+   "card": "cards/s2.html",
+   "render": "renders/s2.mp4",
+   "at": 15.3,
+   "duration": 11.9667,
+   "why": "s2",
+   "sound": {
+    "music": "bed",
+    "sfx": [
+     {
+      "role": "whoosh",
+      "at": 15.7,
+      "volume_db": -9
+     },
+     {
+      "role": "click",
+      "at": 16.8,
+      "volume_db": -5
+     },
+     {
+      "role": "ding",
+      "at": 17.5,
+      "volume_db": -9
+     },
+     {
+      "role": "ding",
+      "at": 18.1,
+      "volume_db": -9
+     },
+     {
+      "role": "ding",
+      "at": 18.7,
+      "volume_db": -9
+     },
+     {
+      "role": "ding",
+      "at": 19.3,
+      "volume_db": -9
+     },
+     {
+      "role": "flip",
+      "at": 19.7,
+      "volume_db": -10
+     },
+     {
+      "role": "flip",
+      "at": 22.9,
+      "volume_db": -10
+     }
+    ]
+   }
+  },
+  {
+   "card": "cards/s3.html",
+   "render": "renders/s3.mp4",
+   "at": 27.266666666666666,
+   "duration": 13.3333,
+   "why": "s3",
+   "sound": {
+    "music": "bed",
+    "sfx": [
+     {
+      "role": "whoosh",
+      "at": 27.7,
+      "volume_db": -9
+     },
+     {
+      "role": "click",
+      "at": 29.0,
+      "volume_db": -5
+     },
+     {
+      "role": "deal",
+      "at": 32.2,
+      "volume_db": -9
+     },
+     {
+      "role": "deal",
+      "at": 33.5,
+      "volume_db": -9
+     },
+     {
+      "role": "deal",
+      "at": 34.7,
+      "volume_db": -9
+     },
+     {
+      "role": "deal",
+      "at": 36.0,
+      "volume_db": -9
+     },
+     {
+      "role": "click",
+      "at": 37.2,
+      "volume_db": -4
+     },
+     {
+      "role": "click",
+      "at": 38.1,
+      "volume_db": -4
+     }
+    ]
+   }
+  },
+  {
+   "card": "cards/s4.html",
+   "render": "renders/s4.mp4",
+   "at": 40.6,
+   "duration": 11.2,
+   "why": "s4",
+   "sound": {
+    "music": "bed",
+    "sfx": [
+     {
+      "role": "whoosh",
+      "at": 40.95,
+      "volume_db": -9
+     },
+     {
+      "role": "click",
+      "at": 42.05,
+      "volume_db": -5
+     },
+     {
+      "role": "flip",
+      "at": 42.7,
+      "volume_db": -10
+     },
+     {
+      "role": "toggle",
+      "at": 44.55,
+      "volume_db": -8
+     },
+     {
+      "role": "click",
+      "at": 46.3,
+      "volume_db": -4
+     },
+     {
+      "role": "flip",
+      "at": 48.95,
+      "volume_db": -10
+     }
+    ]
+   }
+  },
+  {
+   "card": "cards/s5.html",
+   "render": "renders/s5.mp4",
+   "at": 51.8,
+   "duration": 16.2667,
+   "why": "s5",
+   "sound": {
+    "music": "bed",
+    "sfx": [
+     {
+      "role": "whoosh",
+      "at": 52.25,
+      "volume_db": -9
+     },
+     {
+      "role": "click",
+      "at": 53.8,
+      "volume_db": -5
+     },
+     {
+      "role": "deal",
+      "at": 55.45,
+      "volume_db": -9
+     },
+     {
+      "role": "type",
+      "at": 56.5,
+      "volume_db": -10
+     },
+     {
+      "role": "deal",
+      "at": 57.4,
+      "volume_db": -10
+     },
+     {
+      "role": "toggle",
+      "at": 58.95,
+      "volume_db": -9
+     },
+     {
+      "role": "click",
+      "at": 60.6,
+      "volume_db": -4
+     },
+     {
+      "role": "whoosh",
+      "at": 63.0,
+      "volume_db": -10
+     },
+     {
+      "role": "flip",
+      "at": 65.0,
+      "volume_db": -10
+     }
+    ]
+   }
+  },
+  {
+   "card": "cards/s6.html",
+   "render": "renders/s6.mp4",
+   "at": 68.06666666666666,
+   "duration": 13.5667,
+   "why": "s6",
+   "sound": {
+    "music": "bed",
+    "sfx": [
+     {
+      "role": "whoosh",
+      "at": 68.5,
+      "volume_db": -9
+     },
+     {
+      "role": "click",
+      "at": 70.2,
+      "volume_db": -5
+     },
+     {
+      "role": "deal",
+      "at": 70.5,
+      "volume_db": -10
+     },
+     {
+      "role": "toggle",
+      "at": 71.2,
+      "volume_db": -9
+     },
+     {
+      "role": "toggle",
+      "at": 73.4,
+      "volume_db": -9
+     },
+     {
+      "role": "click",
+      "at": 75.15,
+      "volume_db": -6
+     },
+     {
+      "role": "ding",
+      "at": 77.7,
+      "volume_db": -9
+     },
+     {
+      "role": "ding",
+      "at": 78.45,
+      "volume_db": -9
+     },
+     {
+      "role": "ding",
+      "at": 79.2,
+      "volume_db": -9
+     },
+     {
+      "role": "toggle",
+      "at": 79.8,
+      "volume_db": -9
+     }
+    ]
+   }
+  },
+  {
+   "card": "cards/s7.html",
+   "render": "renders/s7.mp4",
+   "at": 81.63333333333334,
+   "duration": 14.6333,
+   "why": "s7",
+   "sound": {
+    "music": "bed",
+    "sfx": [
+     {
+      "role": "whoosh",
+      "at": 82.1,
+      "volume_db": -9
+     },
+     {
+      "role": "click",
+      "at": 83.85,
+      "volume_db": -5
+     },
+     {
+      "role": "flip",
+      "at": 84.7,
+      "volume_db": -10
+     },
+     {
+      "role": "whoosh",
+      "at": 85.6,
+      "volume_db": -10
+     },
+     {
+      "role": "click",
+      "at": 89.2,
+      "volume_db": -4
+     },
+     {
+      "role": "click",
+      "at": 89.7,
+      "volume_db": -4
+     },
+     {
+      "role": "deal",
+      "at": 91.09,
+      "volume_db": -9
+     },
+     {
+      "role": "ding",
+      "at": 91.5,
+      "volume_db": -12
+     },
+     {
+      "role": "toggle",
+      "at": 93.7,
+      "volume_db": -9
+     }
+    ]
+   }
+  },
+  {
+   "card": "cards/s8.html",
+   "render": "renders/s8.mp4",
+   "at": 96.26666666666667,
+   "duration": 12.2667,
+   "why": "s8",
+   "sound": {
+    "music": "bed",
+    "sfx": [
+     {
+      "role": "whoosh",
+      "at": 96.8,
+      "volume_db": -9
+     },
+     {
+      "role": "click",
+      "at": 98.6,
+      "volume_db": -5
+     },
+     {
+      "role": "whoosh",
+      "at": 99.3,
+      "volume_db": -10
+     },
+     {
+      "role": "ding",
+      "at": 101.9,
+      "volume_db": -9
+     },
+     {
+      "role": "tapestop",
+      "at": 104.2,
+      "volume_db": -18
+     }
+    ]
+   }
+  }
+ ]
+}
